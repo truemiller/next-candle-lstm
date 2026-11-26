@@ -1,0 +1,13 @@
+/.venv/
+/.env
+/.env.*
+__pycache__/
+*.py[cod]
+*.duckdb
+*.duckdb.wal
+*.csv
+*.parquet
+*.pem
+*.key
+*.pt
+*.pth
