@@ -6,6 +6,8 @@ __pycache__/
 *.duckdb
 *.duckdb.wal
 *.csv
+!/data/gbpjpy-15m-forecasts.csv
+!/data/btcusdt-hourly-forecasts.csv
 *.parquet
 *.pem
 *.key
